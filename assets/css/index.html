@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuminaCoast Interactive, Inc. | Mobile Web Game Studio &amp; WebGPU Animation Engine — Orlando, FL</title>
+  <meta name="description" content="LuminaCoast Interactive, Inc. is a 38-person animated web game development and mobile WebGPU/WebGL2 engine architecture studio headquartered in Orlando, Florida.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <!-- Top Sticky Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 4h5v11h9v5H5V4z" fill="#ffffff"/>
+            <circle cx="17" cy="7" r="3" fill="#fbbf24"/>
+          </svg>
+        </div>
+        <div class="brand-text-wrap">
+          <span class="brand-name">LuminaCoast Interactive</span>
+          <span class="brand-sub">Orlando, FL • Web Game Studio</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#games">Game Portfolio (12)</a>
+        <a href="#engine">LuminaCore Engine</a>
+        <a href="#team">Team (38)</a>
+        <a href="#office">Orlando Studio</a>
+        <a href="#contact">Company Info &amp; Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-secondary btn-sm">Fact Sheet</a>
+        <a href="mailto:contact@jokeaner.com" class="btn btn-primary btn-sm">contact@jokeaner.com</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow-pill">
+            <span class="pulse-dot"></span>
+            <span>Orlando, FL Simulation &amp; Graphics Cluster • 38 Specialists</span>
+          </div>
+          <h1>
+            Console-Grade <span class="grad">Animated Web Games</span> Engineered for Mobile Browsers.
+          </h1>
+          <p class="hero-lead">
+            <strong>LuminaCoast Interactive, Inc.</strong> is an independent 38-person game studio and runtime engineering team anchored in Orlando’s Central Florida Research Park tech corridor. Led by Co-Founder &amp; Lead Engine Architect <strong>Alex Lin</strong>, we build 60 FPS skeletal-animated HTML5 titles powered by our proprietary <strong>LuminaCore WebGPU/WebGL2 Runtime</strong>.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#games" class="btn btn-primary">Explore All 12 Web Game Cases ↓</a>
+            <a href="#engine" class="btn btn-secondary">Mobile Engine Architecture</a>
+          </div>
+          <div class="kpi-strip">
+            <div class="kpi-box">
+              <div class="kpi-val mono">12 Titles</div>
+              <div class="kpi-lbl">Shipped HTML5 / WebGL2 Productions</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val mono">38 Staff</div>
+              <div class="kpi-lbl">Engineers, Animators &amp; Designers</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val mono">-74% VRAM</div>
+              <div class="kpi-lbl">KTX2/ASTC iOS Jetsam Protection</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val mono">&lt; 1.8s TTI</div>
+              <div class="kpi-lbl">4G Progressive Cold-Start Boot</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Hero Game Viewport -->
+        <div class="hero-showcase">
+          <div class="showcase-screen">
+            <img id="heroMainImg" src="assets/games/game-01.jpg" alt="AetherDrift: Skyward Bastion gameplay">
+          </div>
+          <div class="showcase-hud-bar">
+            <strong id="heroMainTitle">AetherDrift: Skyward Bastion</strong>
+            <span id="heroMainStat" class="mono" style="color:var(--emerald);">60 FPS • 14 DC • 128 MB VRAM</span>
+          </div>
+          <div class="showcase-thumbs">
+            <button type="button" class="showcase-thumb active" data-hero-id="1" aria-label="Preview AetherDrift">
+              <img src="assets/games/game-01.jpg" alt="AetherDrift thumbnail">
+            </button>
+            <button type="button" class="showcase-thumb" data-hero-id="2" aria-label="Preview ChronoRail">
+              <img src="assets/games/game-02.jpg" alt="ChronoRail thumbnail">
+            </button>
+            <button type="button" class="showcase-thumb" data-hero-id="3" aria-label="Preview SunCoast Harbor">
+              <img src="assets/games/game-03.jpg" alt="SunCoast Harbor thumbnail">
+            </button>
+            <button type="button" class="showcase-thumb" data-hero-id="6" aria-label="Preview Velocity Apex">
+              <img src="assets/games/game-06.jpg" alt="Velocity Apex thumbnail">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: 12 Featured Web Game Case Studies -->
+    <section class="section" id="games">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Flagship Portfolio &amp; Runtime Case Studies</div>
+            <h2 class="section-title">12 Production Web Games Built on LuminaCore</h2>
+            <p class="section-desc">
+              Every title below runs natively inside mobile Safari (WKWebView), Android Chrome, and desktop browsers with zero plug-ins. Click any game card to inspect its high-resolution capture, animation pipeline, and mobile runtime telemetry.
+            </p>
+          </div>
+          <div id="gamesVisibleCount" class="mono" style="font-size:0.82rem;color:var(--cyan);font-weight:700;">
+            Showing 12 of 12 Web Game Case Studies
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter games by genre">
+            <button type="button" class="filter-tab active" data-cat="all">All Titles (12)</button>
+            <button type="button" class="filter-tab" data-cat="action">Action &amp; Skeletal RPG (3)</button>
+            <button type="button" class="filter-tab" data-cat="strategy">Strategy &amp; Card (3)</button>
+            <button type="button" class="filter-tab" data-cat="sim">Simulation &amp; Puzzle (3)</button>
+            <button type="button" class="filter-tab" data-cat="arcade">Arcade &amp; Physics (3)</button>
+          </div>
+          <div class="search-wrap">
+            <input type="search" id="gameSearchInput" class="search-input" placeholder="Filter by title, ASTC, WASM, WebAudio..." aria-label="Search game case studies">
+          </div>
+        </div>
+
+        <div class="games-grid" id="gamesGrid">
+          <!-- Populated dynamically by app.js (and pre-verified) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: LuminaCore Mobile Web Engine Architecture -->
+    <section class="section" id="engine">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Research Focus: Animated Game Development &amp; Software Engineering</div>
+            <h2 class="section-title">Solving Real Mobile Web Game Engine Bottlenecks</h2>
+            <p class="section-desc">
+              Drawing on Orlando’s real-time graphics and simulation engineering heritage, our R&amp;D tackles the four hardest failure modes of mobile browser games: CPU bone-skinning limits, iOS WKWebView memory crashes, first-frame shader hitches, and 4G load abandonment.
+            </p>
+          </div>
+        </div>
+
+        <div class="engine-layout">
+          <div class="engine-nav">
+            <button type="button" class="engine-tab-btn active">
+              <div class="engine-tab-num">01 • Animation Systems</div>
+              <div class="engine-tab-title">GPU Dual-Quaternion Skeletal Skinning</div>
+              <div class="engine-tab-sub">WASM SIMD pose blending + RGBA16F bone textures</div>
+            </button>
+            <button type="button" class="engine-tab-btn">
+              <div class="engine-tab-num">02 • Memory &amp; iOS Stability</div>
+              <div class="engine-tab-title">KTX2 / ASTC Hardware Texture Pipeline</div>
+              <div class="engine-tab-sub">Prevents iOS Safari WKWebView Jetsam reloads</div>
+            </button>
+            <button type="button" class="engine-tab-btn">
+              <div class="engine-tab-num">03 • Render Graph</div>
+              <div class="engine-tab-title">Multi-Atlas Batching &amp; Shader Warmup</div>
+              <div class="engine-tab-sub">&lt;20 draw calls + zero first-hit VFX stutter</div>
+            </button>
+            <button type="button" class="engine-tab-btn">
+              <div class="engine-tab-num">04 • Streaming &amp; Audio</div>
+              <div class="engine-tab-title">DAG Cold-Boot &amp; WebAudio Worklet</div>
+              <div class="engine-tab-sub">&lt;1.8 MB initial payload &amp; 7.5ms touch SFX latency</div>
+            </button>
+          </div>
+
+          <div class="engine-panel">
+            <div>
+              <div id="engNum" class="section-kicker mono">Subsystem 01 • Animation R&amp;D</div>
+              <h3 id="engTitle" style="font-size:1.45rem;font-weight:800;margin-bottom:12px;">
+                GPU Dual-Quaternion 2.5D Skeletal Skinning
+              </h3>
+              <p id="engDesc" style="color:var(--text-body);font-size:0.95rem;">
+                Traditional HTML5 engines compute 2D/2.5D Spine &amp; DragonBones vertex deformations on the JavaScript main thread. LuminaCore moves bone-hierarchy blending into WASM SIMD and samples Dual-Quaternion pose textures directly inside the vertex shader.
+              </p>
+            </div>
+
+            <div class="bench-grid">
+              <div class="bench-card">
+                <div id="b1Label" style="font-size:0.82rem;font-weight:800;color:#ffffff;margin-bottom:6px;">
+                  JS Main-Thread CPU Pose Time (500 Rigs)
+                </div>
+                <div id="b1Old" class="mono" style="font-size:0.77rem;color:var(--rose);">
+                  Standard Web Engine: 14.8 ms (Frame Drop)
+                </div>
+                <div id="b1New" class="mono" style="font-size:0.8rem;color:var(--emerald);font-weight:700;margin-top:3px;">
+                  LuminaCore WASM+GPU: 0.45 ms (32x Faster)
+                </div>
+                <div class="bar-track">
+                  <div id="b1Bar" class="bar-fill" style="width:12%;background:linear-gradient(90deg,#10b981,#38bdf8);"></div>
+                </div>
+              </div>
+
+              <div class="bench-card">
+                <div id="b2Label" style="font-size:0.82rem;font-weight:800;color:#ffffff;margin-bottom:6px;">
+                  Sustained Animated Entities @ 60 FPS
+                </div>
+                <div id="b2Old" class="mono" style="font-size:0.77rem;color:var(--text-muted);">
+                  Standard JS Bone Loop: ~70 Entities
+                </div>
+                <div id="b2New" class="mono" style="font-size:0.8rem;color:var(--cyan);font-weight:700;margin-top:3px;">
+                  LuminaCore Instanced Skinning: 640+ Entities
+                </div>
+                <div class="bar-track">
+                  <div id="b2Bar" class="bar-fill" style="width:92%;background:linear-gradient(90deg,#38bdf8,#818cf8);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Core Leadership & 38-Person Team -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Leadership &amp; Engineering Organization</div>
+            <h2 class="section-title">Meet the Architects Behind LuminaCoast</h2>
+            <p class="section-desc">
+              Our 38-person Orlando team unites real-time simulation graphics engineers from Central Florida’s Research Park corridor with veteran 2.5D character animators and mobile netcode specialists.
+            </p>
+          </div>
+        </div>
+
+        <!-- 38-Person Department Composition -->
+        <div class="headcount-bar-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <strong style="font-size:0.95rem;">Studio Organization Breakdown — 38 Full-Time Staff (20–50 Tier)</strong>
+            <span class="mono" style="font-size:0.8rem;color:var(--cyan);">Orlando, FL Headquarters</span>
+          </div>
+          <div class="dept-bar" aria-hidden="true">
+            <div style="width:42.1%;background:#38bdf8;" title="Engine & Software Engineering (16)"></div>
+            <div style="width:31.6%;background:#818cf8;" title="2.5D Animation & Technical Art (12)"></div>
+            <div style="width:15.8%;background:#f59e0b;" title="Gameplay & Economy Design (6)"></div>
+            <div style="width:10.5%;background:#10b981;" title="Mobile Device QA & DevOps (4)"></div>
+          </div>
+          <div class="dept-legend">
+            <span><i class="legend-dot" style="background:#38bdf8;"></i><strong>16</strong> Engine &amp; Software Engineers</span>
+            <span><i class="legend-dot" style="background:#818cf8;"></i><strong>12</strong> Character Animators &amp; Tech Artists</span>
+            <span><i class="legend-dot" style="background:#f59e0b;"></i><strong>6</strong> Gameplay &amp; Systems Designers</span>
+            <span><i class="legend-dot" style="background:#10b981;"></i><strong>4</strong> Mobile QA &amp; Build Telemetry</span>
+          </div>
+        </div>
+
+        <div class="team-grid">
+          <!-- 1. Alex Lin -->
+          <article class="team-card">
+            <div class="team-photo-wrap">
+              <img src="assets/team/alex-lin.jpg" alt="Alex Lin — Co-Founder & Lead Engine Architect">
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">Alex Lin</h3>
+              <div class="team-role">Co-Founder &amp; Lead Engine Architect</div>
+              <p class="team-bio">
+                Directs LuminaCore’s WebGPU/WebGL2 render graph, WASM SIMD skeletal deformation solver, and zero-GC frame scheduler. Previously architected real-time visual simulation runtimes in Orlando’s Research Park cluster.
+              </p>
+              <div class="team-tags">
+                <span class="tag-chip">WebGPU / WebGL2</span>
+                <span class="tag-chip">WASM SIMD</span>
+                <span class="tag-chip">Animation Runtimes</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Ethan Mercer -->
+          <article class="team-card">
+            <div class="team-photo-wrap">
+              <img src="assets/team/ethan-mercer.jpg" alt="Ethan Mercer — Co-Founder & Principal Graphics Systems Engineer">
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">Ethan Mercer</h3>
+              <div class="team-role">Co-Founder &amp; Principal Graphics Systems Engineer</div>
+              <p class="team-bio">
+                Co-founded LuminaCoast to bring native GPU efficiency to mobile browsers. Leads our KTX2/ASTC Basis Universal texture pipeline, mobile thermal DPR governor, and cross-browser shader compiler tooling.
+              </p>
+              <div class="team-tags">
+                <span class="tag-chip">ASTC / KTX2</span>
+                <span class="tag-chip">Tile GPU Profiling</span>
+                <span class="tag-chip">Shader Compilers</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Claire Vance -->
+          <article class="team-card">
+            <div class="team-photo-wrap">
+              <img src="assets/team/claire-vance.jpg" alt="Claire Vance — VP of Animation & Technical Art">
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">Claire Vance</h3>
+              <div class="team-role">VP of Animation &amp; Technical Art</div>
+              <p class="team-bio">
+                Heads our 12-person character animation and rigging studio. Designed the LuminaRig exporter converting multi-layered 2.5D deform meshes into single-pass GPU vertex-texture atlases at 60 FPS.
+              </p>
+              <div class="team-tags">
+                <span class="tag-chip">2.5D Mesh Rigging</span>
+                <span class="tag-chip">Skeletal IK</span>
+                <span class="tag-chip">Art Pipelines</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Marcus Bennett -->
+          <article class="team-card">
+            <div class="team-photo-wrap">
+              <img src="assets/team/marcus-bennett.jpg" alt="Marcus Bennett — Director of Gameplay & Networked Physics">
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">Marcus Bennett</h3>
+              <div class="team-role">Director of Gameplay &amp; Networked Physics</div>
+              <p class="team-bio">
+                Leads deterministic Q16.16 fixed-point WASM physics, WebRTC/WebSocket rollback netcode, and sub-50ms mobile touch gesture prediction across our action RPG and tactical mecha titles.
+              </p>
+              <div class="team-tags">
+                <span class="tag-chip">Deterministic WASM</span>
+                <span class="tag-chip">Rollback Netcode</span>
+                <span class="tag-chip">Combat Feel</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Simone Brooks -->
+          <article class="team-card">
+            <div class="team-photo-wrap">
+              <img src="assets/team/simone-brooks.jpg" alt="Simone Brooks — Lead Mobile Web Runtime & QA Tooling Engineer">
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">Simone Brooks</h3>
+              <div class="team-role">Lead Mobile Web Runtime &amp; QA Tooling Engineer</div>
+              <p class="team-bio">
+                Owns our 40-device iOS/Android hardware telemetry lab, progressive DAG bundle splitter, and lock-free WebAudio Worklet spatial audio engine for instant 4G browser playability.
+              </p>
+              <div class="team-tags">
+                <span class="tag-chip">WKWebView Telemetry</span>
+                <span class="tag-chip">AudioWorklet</span>
+                <span class="tag-chip">4G Bundle DAG</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Nolan Reeves -->
+          <article class="team-card">
+            <div class="team-photo-wrap">
+              <img src="assets/team/nolan-reeves.jpg" alt="Nolan Reeves — Principal Shader & Procedural VFX Engineer">
+            </div>
+            <div class="team-info">
+              <h3 class="team-name">Nolan Reeves</h3>
+              <div class="team-role">Principal Shader &amp; Procedural VFX Engineer</div>
+              <p class="team-bio">
+                Authors MSDF card foil shaders, 2D polar raycasted lighting, and zero-allocation GPU particle systems delivering rich visual combat feedback within strict mobile battery budgets.
+              </p>
+              <div class="team-tags">
+                <span class="tag-chip">GLSL / WGSL</span>
+                <span class="tag-chip">2D Global Illumination</span>
+                <span class="tag-chip">MSDF UI</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Orlando Studio Workspace -->
+    <section class="section" id="office">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Inside Our Orlando, FL Workspace</div>
+            <h2 class="section-title">Where Simulation Engineering Meets Indie Game Craft</h2>
+            <p class="section-desc">
+              Located minutes from the Central Florida Research Park and UCF graphics corridor in Orlando, Florida, our studio is built around low-walled collaboration bays, calibrated animation rigs, and a live mobile WebView testing bench. Click any photo to enlarge.
+            </p>
+          </div>
+        </div>
+
+        <div class="office-grid">
+          <article class="office-card" data-office-idx="0">
+            <div class="office-img-wrap">
+              <img src="assets/office/office-01-production-floor.jpg" alt="LuminaCoast 38-Seat Main Production Floor" loading="lazy">
+            </div>
+            <div class="office-caption">
+              <div class="office-zone">Zone 01 • Main Studio Floor</div>
+              <h3 class="office-title">38-Seat Engine &amp; Game Production Floor</h3>
+              <p class="office-desc">Open dual-monitor dev bays uniting engine programmers, character animators, and level designers under one roof.</p>
+            </div>
+          </article>
+
+          <article class="office-card" data-office-idx="1">
+            <div class="office-img-wrap">
+              <img src="assets/office/office-02-systems-whiteboard.jpg" alt="Architecture Pod and Systems Whiteboard Wall" loading="lazy">
+            </div>
+            <div class="office-caption">
+              <div class="office-zone">Zone 02 • Systems &amp; Render Graph Pod</div>
+              <h3 class="office-title">Architecture Pod &amp; Whiteboard Wall</h3>
+              <p class="office-desc">Core runtime workstations adjacent to our full-wall architecture diagramming board for render-pass and memory reviews.</p>
+            </div>
+          </article>
+
+          <article class="office-card" data-office-idx="2">
+            <div class="office-img-wrap">
+              <img src="assets/office/office-03-animation-rigging-bay.jpg" alt="2.5D Skeletal Animation and Shader Authoring Bay" loading="lazy">
+            </div>
+            <div class="office-caption">
+              <div class="office-zone">Zone 03 • Technical Art &amp; Rigging</div>
+              <h3 class="office-title">2.5D Skeletal Animation &amp; Shader Bay</h3>
+              <p class="office-desc">Ultrawide timeline and mesh-deformation station where technical artists tune 60 FPS bone weights and VFX curves.</p>
+            </div>
+          </article>
+
+          <article class="office-card" data-office-idx="3">
+            <div class="office-img-wrap">
+              <img src="assets/office/office-04-engine-sprint-table.jpg" alt="Frame-Budget and Mobile Profiling War Room" loading="lazy">
+            </div>
+            <div class="office-caption">
+              <div class="office-zone">Zone 04 • Mobile Profiling Bench</div>
+              <h3 class="office-title">Frame-Budget &amp; Device Profiling Table</h3>
+              <p class="office-desc">Collaborative optimization sprint table for side-by-side iOS WKWebView and Android Chrome GPU frame-trace audits.</p>
+            </div>
+          </article>
+
+          <article class="office-card" data-office-idx="4">
+            <div class="office-img-wrap">
+              <img src="assets/office/office-05-playtest-conference.jpg" alt="Studio Reception and Glass Playtest Conference Suite" loading="lazy">
+            </div>
+            <div class="office-caption">
+              <div class="office-zone">Zone 05 • Reception &amp; Playtest Suite</div>
+              <h3 class="office-title">Entrance &amp; Glass Playtest Review Room</h3>
+              <p class="office-desc">Studio reception and glass-enclosed conference suite hosting weekly milestone playtests and publishing reviews.</p>
+            </div>
+          </article>
+
+          <article class="office-card" data-office-idx="5">
+            <div class="office-img-wrap">
+              <img src="assets/office/office-06-collab-pods.jpg" alt="Gameplay Design and Audio Integration Pods" loading="lazy">
+            </div>
+            <div class="office-caption">
+              <div class="office-zone">Zone 06 • Cross-Discipline Pods</div>
+              <h3 class="office-title">Gameplay Design &amp; Audio Breakout Pods</h3>
+              <p class="office-desc">Modular feature-team desks paired with rear lounge seating for combat balance sessions and WebAudio mix checks.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Corporate Profile Fact Sheet (One-Click Copy) & Contact -->
+    <section class="section" id="contact" style="border-bottom:none;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Corporate Directory &amp; Engineering Contact</div>
+            <h2 class="section-title">Studio Fact Sheet &amp; Direct Inquiries</h2>
+            <p class="section-desc">
+              Verified corporate profile for publishing partners, research collaborations, and platform developer registries. Click any field to copy directly to your clipboard.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="factsheet-card">
+            <h3 style="font-size:1.18rem;font-weight:800;">Official Studio Profile</h3>
+            <p style="font-size:0.85rem;color:var(--text-muted);margin-top:4px;">
+              Headquartered in Orlando’s Central Florida simulation &amp; interactive entertainment cluster.
+            </p>
+
+            <div class="fact-list">
+              <div class="fact-row">
+                <div class="fact-meta">
+                  <span class="fact-label">Company / Organization Name</span>
+                  <span class="fact-value">LuminaCoast Interactive, Inc.</span>
+                </div>
+                <button type="button" class="copy-btn" data-copy="LuminaCoast Interactive, Inc." data-label="Company Name">Copy</button>
+              </div>
+
+              <div class="fact-row">
+                <div class="fact-meta">
+                  <span class="fact-label">Headquarters Location</span>
+                  <span class="fact-value">Research Parkway Corridor, Orlando, FL 32826, USA</span>
+                </div>
+                <button type="button" class="copy-btn" data-copy="Orlando, FL, USA" data-label="Location">Copy</button>
+              </div>
+
+              <div class="fact-row">
+                <div class="fact-meta">
+                  <span class="fact-label">Company Size (Headcount)</span>
+                  <span class="fact-value">38 Employees (20–50 Tier)</span>
+                </div>
+                <button type="button" class="copy-btn" data-copy="38" data-label="Headcount">Copy</button>
+              </div>
+
+              <div class="fact-row">
+                <div class="fact-meta">
+                  <span class="fact-label">Primary Technical Contact</span>
+                  <span class="fact-value">Alex Lin — Co-Founder &amp; Lead Engine Architect</span>
+                </div>
+                <button type="button" class="copy-btn" data-copy="Alex Lin" data-label="Contact Name">Copy</button>
+              </div>
+
+              <div class="fact-row">
+                <div class="fact-meta">
+                  <span class="fact-label">Title / Role</span>
+                  <span class="fact-value">Co-Founder &amp; Lead Engine Architect</span>
+                </div>
+                <button type="button" class="copy-btn" data-copy="Co-Founder & Lead Engine Architect" data-label="Title">Copy</button>
+              </div>
+
+              <div class="fact-row">
+                <div class="fact-meta">
+                  <span class="fact-label">Official Work Email</span>
+                  <span class="fact-value mono" style="color:var(--cyan);">contact@jokeaner.com</span>
+                </div>
+                <button type="button" class="copy-btn" data-copy="contact@jokeaner.com" data-label="Email">Copy</button>
+              </div>
+
+              <div class="fact-row">
+                <div class="fact-meta">
+                  <span class="fact-label">Primary R&amp;D Focus</span>
+                  <span class="fact-value">Animated Game Development • Software Engineering</span>
+                </div>
+                <button type="button" class="copy-btn" data-copy="Animated Game Development, Software Engineering" data-label="R&D Focus">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Partnership & Technical Inquiry Form -->
+          <div class="inquiry-card">
+            <h3 style="font-size:1.18rem;font-weight:800;">Contact Engineering &amp; Publishing</h3>
+            <p style="font-size:0.85rem;color:var(--text-muted);margin:4px 0 18px;">
+              Reach Alex Lin and our Orlando production desk directly at <a href="mailto:contact@jokeaner.com" style="color:var(--cyan);text-decoration:underline;">contact@jokeaner.com</a> or send a message below.
+            </p>
+
+            <div id="formSuccessBanner" style="display:none;margin-bottom:16px;padding:13px 15px;border-radius:10px;background:rgba(16,185,129,0.14);border:1px solid var(--emerald);color:#d1fae5;font-size:0.86rem;font-weight:600;">
+              <span id="formSuccessText"></span>
+            </div>
+
+            <form id="inquiryForm" novalidate>
+              <div class="form-group">
+                <label for="inName">Your Name</label>
+                <input type="text" id="inName" class="form-control" placeholder="Jordan Taylor" required>
+              </div>
+              <div class="form-group">
+                <label for="inEmail">Work Email</label>
+                <input type="email" id="inEmail" class="form-control" placeholder="jordan@partnerstudio.com" required>
+              </div>
+              <div class="form-group">
+                <label for="inTopic">Inquiry Topic</label>
+                <select id="inTopic" class="form-control">
+                  <option value="Web Game Co-Development & Publishing">Web Game Co-Development &amp; Publishing</option>
+                  <option value="LuminaCore WebGPU/WebGL2 Engine Licensing">LuminaCore WebGPU/WebGL2 Engine Licensing</option>
+                  <option value="Research & Graphics SDK Collaboration">Research &amp; Graphics SDK Collaboration</option>
+                  <option value="Careers in Orlando, FL">Careers in Orlando, FL</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="inMsg">Project or Technical Details</label>
+                <textarea id="inMsg" class="form-control" placeholder="Tell us about your target mobile web platform, animation pipeline, or partnership goals..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Send Message to Studio Desk</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#ffffff;">LuminaCoast Interactive, Inc.</strong> • Orlando, Florida, USA • 38-Person Web Game &amp; Engine Studio
+      </div>
+      <div class="mono">
+        <a href="mailto:contact@jokeaner.com" style="color:var(--cyan);">contact@jokeaner.com</a> • © 2026 LuminaCoast Interactive, Inc.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Game Case Study Modal -->
+  <div class="modal-backdrop" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalGameTitle">
+    <div class="modal-dialog">
+      <div class="modal-top">
+        <strong id="modalGameTitle" style="font-size:1.05rem;">Game Case Study</strong>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button type="button" class="btn btn-secondary btn-sm" id="prevGameBtn">← Prev</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="nextGameBtn">Next →</button>
+          <button type="button" class="modal-close" id="closeGameModal" aria-label="Close modal">×</button>
+        </div>
+      </div>
+      <div class="modal-content">
+        <div class="modal-img-frame">
+          <img id="modalGameImg" src="assets/games/game-01.jpg" alt="Game screenshot">
+        </div>
+        <div class="modal-metrics-grid">
+          <div class="kpi-box">
+            <div class="kpi-lbl">Target Frame Rate</div>
+            <div id="mFps" class="kpi-val mono" style="font-size:1.05rem;color:var(--emerald);">60.0 FPS</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-lbl">GPU Draw Calls</div>
+            <div id="mDc" class="kpi-val mono" style="font-size:1.05rem;color:var(--cyan);">14 Batched</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-lbl">Mobile Safari VRAM</div>
+            <div id="mVram" class="kpi-val mono" style="font-size:1.05rem;">128 MB</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-lbl">4G Cold-Start Boot</div>
+            <div id="mBoot" class="kpi-val mono" style="font-size:1.05rem;color:#fbbf24;">1.8 MB (1.9s)</div>
+          </div>
+        </div>
+        <p id="modalGameSummary" style="color:var(--text-body);margin-bottom:14px;font-size:0.94rem;"></p>
+        <div class="pain-box" style="margin-bottom:12px;">
+          <strong>Mobile Web Engine Pain-Point Solved</strong>
+          <span id="modalGamePain"></span>
+        </div>
+        <div class="pain-box" style="border-left-color:var(--cyan);margin-bottom:0;">
+          <strong style="color:var(--cyan);">Under-the-Hood Runtime Architecture</strong>
+          <span id="modalGameArch"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Office Lightbox Modal -->
+  <div class="modal-backdrop" id="officeModal" role="dialog" aria-modal="true" aria-labelledby="officeModalTitle">
+    <div class="modal-dialog" style="max-width:860px;">
+      <div class="modal-top">
+        <strong id="officeModalTitle" style="font-size:1.02rem;">Orlando Studio Workspace</strong>
+        <button type="button" class="modal-close" id="closeOfficeModal" aria-label="Close office photo">×</button>
+      </div>
+      <div class="modal-content">
+        <div class="modal-img-frame">
+          <img id="officeModalImg" src="assets/office/office-01-production-floor.jpg" alt="Orlando office space">
+        </div>
+        <p id="officeModalDesc" style="color:var(--text-body);font-size:0.93rem;"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
